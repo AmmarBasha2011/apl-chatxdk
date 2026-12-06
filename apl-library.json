@@ -1,0 +1,20 @@
+{
+  "name": "chatxdk",
+  "package": "chatxdk",
+  "version": "1.0.0",
+  "title": "مكتبة chatxdk — مكتبة chat_xdk للغة APL للغة APL",
+  "description": "مكتبة chat_xdk للغة APL. كلمات عربية للغة APL تلف حزمة chat_xdk.",
+  "entry": "chatxdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chatxdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chatxdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chatxdk"
+}
