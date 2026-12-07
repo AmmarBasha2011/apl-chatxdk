@@ -2,7 +2,7 @@
   "name": "chatxdk",
   "package": "chatxdk",
   "version": "1.0.0",
-  "title": "مكتبة chatxdk — مكتبة chat_xdk للغة APL للغة APL",
+  "title": "مكتبة chatxdk للغة APL",
   "description": "مكتبة chat_xdk للغة APL. كلمات عربية للغة APL تلف حزمة chat_xdk.",
   "entry": "chatxdk_funcs.py",
   "license": "PSF-2.0",
